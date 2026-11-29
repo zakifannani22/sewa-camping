@@ -1,0 +1,6 @@
+.env 
+config.local.php
+
+.ds_store
+thumbs.db
+*.log
